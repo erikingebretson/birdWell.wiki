@@ -53,3 +53,4 @@
 * index on **`stars`**, unique: true 
 * index on **`reviewer_id`**, unique: true 
 * index on **`product_id`**, unique: true 
+***
