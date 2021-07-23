@@ -6,8 +6,9 @@ Below includes birdWell's seven planned MVP features:
     * time estimate: 1 day | 8/2 completion
 3. AWS
     * Amazon RDS DB setup
+    * DB Seeded with product details and review instances 
         * note - more research to be done here
-    * time estimate: 1 days | 8/2 completion
+    * time estimate: 1 days | 8/3 completion
 4. Product List and Detail pages
     * Product List Page
         * seed db with products - 4 mens / 4 womens
@@ -16,18 +17,18 @@ Below includes birdWell's seven planned MVP features:
         * Includes product name, colorway thumbnails, sizes, review average score,
         * able to cart item - select size and colorway then add to cart
         * product reviews CRU feature
-    * time estimate: 5 days | 8/ completion
+    * time estimate: 5 days | 8/8 completion
 5. Cart CRUD feature
     * Sidebar / cart modal 
     * Add items to cart / remove items from cart
     * Cart displays carted items and subtotal
-    * time estimate: 2 days
+    * time estimate: 2 days | 8/10 completion
 6. Visually Appealing Homepage
     * hero homepage elements
         * Drop down top navigation
         * Hero story - shop mens/womens
         * Collections merch box carousel
         * BONUS: mobile friendly screen responsiveness
-    * time estimate: 2 days / 
+    * time estimate: 2 days / 8/12 completion
 7.  Production README
     * time estimate: 1/2 day | 8/12 completion
