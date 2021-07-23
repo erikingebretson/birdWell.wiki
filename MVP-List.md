@@ -10,8 +10,11 @@ Welcome to the birdWell wiki!
     *
     * time estimate:
 5. Cart CRUD feature
+    *
     * time estimate: 
 6. Visually Appealing Homepage
+    *
     * time estimate: 
 7. Product Detail page
+    *
     * time estimate: 
