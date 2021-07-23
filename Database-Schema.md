@@ -1,4 +1,4 @@
-**`user_table`**
+## **`user_table`**
 
 |   column name     |   data type |         details       |
 |:-----------------:|:-----------:|:---------------------:|
