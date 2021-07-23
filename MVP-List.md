@@ -1,4 +1,4 @@
-Below includes birdWell's seven planned MVP features: 
+birdWell will be a site clone of allBird' footwear branded site. The site clone will feature a homepage, product list page and product detail page with an emphasis on styling and ecommerce functionality. User's will be able to shop the clone site by creating accounts, adding product to cart and reviewing product. As birdWell is a clone, functionality will stop at checkout and user will only be able to cart items. See below for birdWell's seven planned MVP features: 
 
 1. Hosting on Heroku
 2. User Auth / Login
