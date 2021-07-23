@@ -5,7 +5,7 @@ Welcome to the birdWell wiki!
 2. Hosting on Heroku
     * time estimate: 1/2 day
 3. User Auth / Login
-    *x
+    * 
     * time estimate: 1 day
 4. AWS
     *x
