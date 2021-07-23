@@ -1,27 +1,25 @@
 Welcome to the birdWell wiki!
-1. Production README
-    * x
-    * time estimate: 1/2 day
-2. Hosting on Heroku
-    * x
-    * time estimate: 1/2 day
-3. User Auth / Login
+
+1. Hosting on Heroku
+2. User Auth / Login
     * x
     * time estimate: 1 day
-4. AWS
+3. AWS
     * x
     * time estimate: 2 days
-5. Cart CRUD feature
+4. Cart CRUD feature
     * Sidebar / cart modal 
+    * Add items to cart / remove items from cart
+    *
     * time estimate: 2 days
-6. Visually Appealing Homepage
+5. Visually Appealing Homepage
     * hero homepage elements
         * Drop down top navigation
         * Hero story - shop mens/womens
-        * Collections Carousel
+        * Collections merch box carousel
         * BONUS: mobile friendly screen responsiveness
     * time estimate: 2 days
-7. Product List and Detail pages
+6. Product List and Detail pages
     * Product List Page
         * seed db with products - 4 mens / 4 womens
         * PLP grid including image thumbnail colorway carousel 
@@ -30,3 +28,6 @@ Welcome to the birdWell wiki!
         * able to cart item - select size and colorway then add to cart
         * product reviews CRU feature
     * time estimate: 4 days
+7.  Production README
+    * x
+    * time estimate: 1/2 day
