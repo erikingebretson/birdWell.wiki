@@ -1,6 +1,6 @@
 Welcome to the birdWell wiki!
 1. Production README
-* time estimate: .5 day
+** time estimate: .5 day
 2. Hosting on Heroku
 * time estimate: .5 day
 3. User Auth / Login
