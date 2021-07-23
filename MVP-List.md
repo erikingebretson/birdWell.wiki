@@ -17,6 +17,7 @@ Welcome to the birdWell wiki!
 6. Visually Appealing Homepage
     * x
     * time estimate: 
-7. Product Detail page
-    * x
+7. Product List and Detail pages
+    * Product List Page
+    * Product Detail Page
     * time estimate: 
