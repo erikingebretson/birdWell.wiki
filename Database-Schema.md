@@ -8,6 +8,8 @@
 | `session_token`   | bigInt      | not null, indexed     |
 | `cart_id`         | integer     | foreign key           |
 | `review_id`       | integer     | foreign key           |
+***
+
 
 * index on **`username`**, unique: true 
 * index on **`session_token`**, unique: true 
