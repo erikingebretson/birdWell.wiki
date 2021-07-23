@@ -10,14 +10,23 @@ Welcome to the birdWell wiki!
     * time estimate: 1 day
 4. AWS
     * x
-    * time estimate:
+    * time estimate: 2 days
 5. Cart CRUD feature
-    * x
-    * time estimate: 
+    * Sidebar / cart modal 
+    * time estimate: 2 days
 6. Visually Appealing Homepage
-    * x
-    * time estimate: 
+    * hero homepage elements
+        * Drop down top navigation
+        * Hero story - shop mens/womens
+        * Collections Carousel
+        * BONUS: mobile friendly screen responsiveness
+    * time estimate: 2 days
 7. Product List and Detail pages
     * Product List Page
+        * seed db with products - 4 mens / 4 womens
+        * PLP grid including image thumbnail colorway carousel 
     * Product Detail Page
-    * time estimate: 
+        * Includes product name, colorway thumbnails, sizes, review average score,
+        * able to cart item - select size and colorway then add to cart
+        * product reviews CRU feature
+    * time estimate: 4 days
