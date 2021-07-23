@@ -1,4 +1,4 @@
-Welcome to the birdWell wiki!
+Below includes birdWell's seven planned MVP features: 
 
 1. Hosting on Heroku
 2. User Auth / Login
@@ -6,6 +6,7 @@ Welcome to the birdWell wiki!
     * time estimate: 1 day | 8/2 completion
 3. AWS
     * Amazon RDS DB setup
+        * note - more research to be done here
     * time estimate: 1 days | 8/2 completion
 4. Product List and Detail pages
     * Product List Page
@@ -19,7 +20,7 @@ Welcome to the birdWell wiki!
 5. Cart CRUD feature
     * Sidebar / cart modal 
     * Add items to cart / remove items from cart
-    *
+    * Cart displays carted items and subtotal
     * time estimate: 2 days
 6. Visually Appealing Homepage
     * hero homepage elements
@@ -29,5 +30,4 @@ Welcome to the birdWell wiki!
         * BONUS: mobile friendly screen responsiveness
     * time estimate: 2 days / 
 7.  Production README
-    * x
     * time estimate: 1/2 day | 8/12 completion
