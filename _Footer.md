@@ -1,6 +1,8 @@
 {
     entities: {
-        users: {}, 
+        * users: {
+            * 1: {},  
+        }, 
     },
     session: {},
     ui: {},
