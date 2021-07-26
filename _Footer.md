@@ -30,6 +30,19 @@
                   product_id: ,
                 }
                },
+        products: {
+             1: {
+                 id: 1,
+                 product_name: ,
+                 size: ,
+                 colorway: ,
+                 price: ,
+                 cart_id: ,
+                 review_id: 
+                 }
+               }
+        reviews: {
+               }
     session: {
              currentUser: 1
              },
