@@ -12,6 +12,7 @@
 * index on **`username`**, unique: true 
 * index on **`session_token`**, unique: true 
 * index on **`cart_id`**, unique: true 
+* **`cart_id`** index referencing **`carts`** table primary key
 * index on **`review_id`**, unique: true 
 ***
 
