@@ -42,6 +42,12 @@
                  }
                }
         reviews: {
+                 id: ,
+                 title: ,
+                 body: ,
+                 stars: ,
+                 reviewer_id: ,
+                 product_id: 
                }
     session: {
              currentUser: 1
