@@ -48,7 +48,7 @@
                 }
         },
     errors: {
-             account-creation: 'Required fields cannot be blank.',
-             review-input: 'Review cannot be blank.'
+             account_create: 'Required fields cannot be blank.',
+             review_input: 'Review cannot be blank.'
             }
 }```
