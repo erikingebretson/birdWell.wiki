@@ -43,7 +43,8 @@
              1: {
                  loading: true/false,
                  dark_mode: true/false,
-                 cart_toggle: true/false
+                 cart_toggle: true/false,
+                 device_width: 600
                 }
         },
     errors: {
