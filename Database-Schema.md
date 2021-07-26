@@ -12,8 +12,8 @@
 * index on **`username`**, unique: true 
 * index on **`session_token`**, unique: true 
 * index on **`cart_id`**, unique: true 
-* **`cart_id`** foreign key referencing **`carts`** table primary key
 * index on **`review_id`**, unique: true
+* **`cart_id`** foreign key referencing **`carts`** table primary key
 * **`review_id`** foreign key referencing **`reviews`** table primary key
  
 ***
@@ -27,8 +27,8 @@
 | `product_id` | integer   | not null, foreign key |
 
 * index on **`user_id`**, unique: true 
-* **`user_id`** foreign key referencing **`carts`** table primary key
 * index on **`product_id`**, unique: true 
+* **`user_id`** foreign key referencing **`carts`** table primary key
 * **`product_id`** foreign key referencing **`products`** table primary key
 ***
 
@@ -45,8 +45,8 @@
 | `review_id`    | integer   | foreign key, indexed  |
 
 * index on **`cart_id`**, unique: true 
-* **`cart_id`** foreign key referencing **`carts`** table primary key
 * index on **`review_id`**, unique: true 
+* **`cart_id`** foreign key referencing **`carts`** table primary key
 * **`review_id`** foreign key referencing **`review`** table primary key
 ***
 
@@ -63,7 +63,7 @@
 
 * index on **`stars`**, unique: true 
 * index on **`reviewer_id`**, unique: true 
-* **`reviewer_id`** foreign key referencing **`reviews`** table primary key
 * index on **`product_id`**, unique: true 
+* **`reviewer_id`** foreign key referencing **`reviews`** table primary key
 * **`product_id`** foreign key referencing **`products`** table primary key
 ***
