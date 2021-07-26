@@ -46,6 +46,14 @@
     session: {
              currentUser: 1
              },
-    ui: {},
-    errors: {}
+    ui: {
+             1: {
+                 loading: ,
+                 dark_mode: ,
+                 cart_modal: 
+                }
+        },
+    errors: {
+             ex: 
+            }
 }```
