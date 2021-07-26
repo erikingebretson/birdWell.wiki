@@ -36,7 +36,7 @@
 | `size`         | integer   | not null              |
 | `colorway`     | string    | not null              |
 | `price`        | integer   | not null              |
-| `cart_id`      | integer   | not null, indexed     |
+| `cart_id`      | integer   | foreign key, indexed  |
 | `review_id`    | integer   | foreign key, indexed  |
 
 * index on **`cart_id`**, unique: true 
@@ -51,7 +51,7 @@
 | `title`       | string    | not null              |
 | `body`        | text      | not null              |
 | `stars`       | integer   | not null              |
-| `reviewer_id` | integer   | not null, indexed     |
+| `reviewer_id` | integer   | foreign key, indexed  |
 | `product_id`  | integer   | foreign key, indexed  |
 
 * index on **`stars`**, unique: true 
