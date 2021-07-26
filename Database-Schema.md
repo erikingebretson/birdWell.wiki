@@ -28,7 +28,7 @@
 
 * index on **`user_id`**, unique: true 
 * index on **`product_id`**, unique: true 
-* **`user_id`** foreign key referencing **`carts`** table primary key
+* **`user_id`** foreign key referencing **`user`** table primary key
 * **`product_id`** foreign key referencing **`products`** table primary key
 ***
 
