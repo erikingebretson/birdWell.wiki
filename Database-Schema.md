@@ -47,7 +47,7 @@
 * index on **`cart_id`**, unique: true 
 * index on **`review_id`**, unique: true 
 * **`cart_id`** foreign key referencing **`carts`** table primary key
-* **`review_id`** foreign key referencing **`review`** table primary key
+* **`review_id`** foreign key referencing **`reviews`** table primary key
 ***
 
 ## **`reviews`**
