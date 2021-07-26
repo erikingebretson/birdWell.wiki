@@ -21,8 +21,8 @@
              1: {
                  id: 1,
                  product_name: Tree Runner,
-                 size: [6,7,8,9,10,11],
-                 colorway: ['Chamonix', 'Mist', 'Navy Night'],
+                 size: 10,
+                 colorway: 'Chamonix',
                  price: 95,
                  cart_id: [1],
                  review_id: []
