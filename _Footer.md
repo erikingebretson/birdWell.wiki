@@ -47,6 +47,7 @@
                 }
         },
     errors: {
-             ex: 
+             account-creation: 'Required fields cannot be blank.',
+             review-input: 'Review cannot be blank.'
             }
 }```
