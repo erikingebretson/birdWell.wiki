@@ -3,7 +3,7 @@
         users: {
              1: {
                   id: 1,
-                  username: eample@yahoo.com,
+                  username: example@yahoo.com,
                   password_digest: ex1234,
                   session_token: ex5678,
                   cart_id: 1,
