@@ -1,7 +1,7 @@
 * `/`
     * `Homepage`
 * `/account`
-    * `ogin form`
+    * `login form`
     * `create account form`
 * /cart
 * /shoes
