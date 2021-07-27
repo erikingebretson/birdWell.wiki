@@ -1,8 +1,13 @@
 * `/`
     * `Homepage`
 * `/account`
-    * `login form`
-    * `create account form`
-* /cart
-* /shoes
-* /shoes/:id
+    * `LoginForm`
+    * `CreateAccountForm`
+* `/cart`
+    * `CartIndex`
+* `/shoes`
+    * `ShoeIndex`
+        * `ShoeIndexItem`
+* `/shoes/:id`
+    * `ShoeShow`
+    * `ReviewForm`
