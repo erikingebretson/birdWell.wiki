@@ -1,7 +1,7 @@
-* /
-    * Homepage
-* /account
-    * login form
+* **/**
+    * **Homepage**
+* **/account**
+    * **login form**
     * create account form
 * /cart
 * /shoes
