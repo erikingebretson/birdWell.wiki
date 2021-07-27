@@ -22,4 +22,4 @@
 
 ## `reviews`
 * `POST /api/reviews` - create a review
-* `GET /api/reviews` - get relevant reviews 
+* `GET /api/reviews` - return relevant reviews 
