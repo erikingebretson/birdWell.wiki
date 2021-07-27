@@ -1,8 +1,8 @@
-* **/**
-    * **Homepage**
-* **/account**
-    * **login form**
-    * create account form
+* `/`
+    * `Homepage`
+* `/account`
+    * `ogin form`
+    * `create account form`
 * /cart
 * /shoes
 * /shoes/:id
