@@ -17,7 +17,7 @@
 ## `carts`
 * `GET /api/carts/:id` - returns a cart
 * `POST /api/carts` - create a cart 
-* `PATCH /api/carts` - update a cart
+* `PATCH /api/carts` - update a cart | add or remove
 * `DELETE /api/carts/:id` - delete a cart
 
 ## `reviews`
