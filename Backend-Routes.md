@@ -7,12 +7,20 @@
 ***
 
 ## `users`
-* `GET /api/user` - returns the user's information when logging in
+* `GET /api/users` - returns the user's information when logging in
+* `POST /api/users`- create account
 
 ## `session`
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
 
 ## `carts`
-* `POST /api/cart` - create a cart
-* `PATCH /api/cart` - update a cart
+* `GET /api/carts/:id` - returns a cart
+* `POST /api/carts` - create a cart 
+* `PATCH /api/carts` - update a cart
+* `DELETE /api/carts/:id` - udletea  cart
+
+## `products`
+
+## `reviews`
+* `POST /api/reviews` - create a review
