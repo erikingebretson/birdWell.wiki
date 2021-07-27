@@ -4,8 +4,11 @@
     * `LoginForm`
     * `CreateAccountForm`
 * `/cart`
+    * `CartIndexComponent`
     * `CartIndex`
+        * `CartIndexItem`
 * `/shoes`
+    * `ShoeIndexComponent`
     * `ShoeIndex`
         * `ShoeIndexItem`
 * `/shoes/:id`
