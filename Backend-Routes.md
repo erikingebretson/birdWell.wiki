@@ -1,10 +1,8 @@
 ## HTML
-***
 
 
 
 ## API Endpoints
-***
 
 ## `users`
 * `GET /api/users` - returns the user's information when logging in
