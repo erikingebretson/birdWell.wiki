@@ -1,7 +1,10 @@
 ## Frontend Routes
 
 * `/`
-    * `CartModal`
+    * `HomepageComponent`
+        * `TopNavigation`
+        * `HeroContent`
+        * `CollectionsCarousel`   
 * `/account`
     * `LoginForm`
     * `CreateAccountForm`
