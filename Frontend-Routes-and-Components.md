@@ -1,5 +1,5 @@
 * `/`
-    * `Homepage`
+    * `CartModal`
 * `/account`
     * `LoginForm`
     * `CreateAccountForm`
