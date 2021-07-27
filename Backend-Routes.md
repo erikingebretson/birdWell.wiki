@@ -18,9 +18,8 @@
 * `GET /api/carts/:id` - returns a cart
 * `POST /api/carts` - create a cart 
 * `PATCH /api/carts` - update a cart
-* `DELETE /api/carts/:id` - udletea  cart
-
-## `products`
+* `DELETE /api/carts/:id` - delete a cart
 
 ## `reviews`
 * `POST /api/reviews` - create a review
+* `GET /api/reviews` - get relevant reviews 
