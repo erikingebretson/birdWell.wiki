@@ -53,4 +53,4 @@
              review_input: 'Review cannot be blank.'
             }
            }
-          }
+}
