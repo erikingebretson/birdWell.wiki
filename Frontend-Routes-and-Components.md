@@ -22,4 +22,5 @@
 * `/shoes/:id`
     * `ShowShowContainer`
     * `ShoeShow`
+        * `ReviewIndex`
         * `ReviewForm`
