@@ -18,6 +18,10 @@
 * `PATCH /api/carts` - update a cart | add or remove
 * `DELETE /api/carts/:id` - delete a cart
 
+## `shoes`
+* `GET /api/shoes` - returns all shoes
+* `GET /api/shoes/:id` - returns a shoe
+
 ## `reviews`
 * `POST /api/reviews` - create a review
 * `GET /api/reviews` - return relevant reviews 
