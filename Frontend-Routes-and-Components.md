@@ -1,22 +1,25 @@
 ## Frontend Routes
 
 * `/`
-    * `HomepageComponent`
-        * `TopNavigation`
-        * `HeroContent`
+    * `HomepageContainer`
+    * `Homepage`
+        * `TopNavigation` - links to `ShowShow`, ``
+        * `HomepageHero`
         * `CollectionsCarousel`   
 * `/account`
+    * `AccountShowContainer`
     * `UserForm`
         * `LoginForm`
         * `CreateAccountForm`
 * `/cart`
-    * `CartIndexComponent`
+    * `CartIndexContainer`
     * `CartIndex`
         * `CartIndexItem`
 * `/shoes`
-    * `ShoeIndexComponent`
+    * `ShoeIndexContainer`
     * `ShoeIndex`
-        * `ShoeIndexItem`
+        * `ShoeIndexItem` - links to `ShoeShow`
 * `/shoes/:id`
+    * `ShowShowContainer`
     * `ShoeShow`
         * `ReviewForm`
