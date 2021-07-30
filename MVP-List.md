@@ -6,12 +6,12 @@ The app clone will feature a homepage, product list page and product detail page
 1. Hosting on Heroku
 2. User Auth / Login
     * User can create acount and log in
-    * time estimate: 1 day | 8/2 completion
+    * DB Setup
+        * Seeded with product details and review instances 
+    * time estimate: 1 day | 8/3 completion
 3. AWS
-    * Amazon RDS DB setup
-    * DB Seeded with product details and review instances 
-        * note - more research to be done here
-    * time estimate: 1 days | 8/3 completion
+    * Amazon AWS S3 image hosting
+    * time estimate: 1 days | 8/4 completion
 4. Product List and Detail pages
     * Product List Page
         * seed db with products - 4 mens / 4 womens
@@ -20,7 +20,7 @@ The app clone will feature a homepage, product list page and product detail page
         * Includes product name, colorway thumbnails, sizes, review average score,
         * able to cart item - select size and colorway then add to cart
         * product reviews CRU feature
-    * time estimate: 5 days | 8/8 completion
+    * time estimate: 4-5 days | 8/8-9 completion
 5. Cart CRUD feature
     * Sidebar / cart modal 
     * Add items to cart / remove items from cart
