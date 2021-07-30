@@ -6,8 +6,9 @@
         * `HeroContent`
         * `CollectionsCarousel`   
 * `/account`
-    * `LoginForm`
-    * `CreateAccountForm`
+    * `UserForm`
+        * `LoginForm`
+        * `CreateAccountForm`
 * `/cart`
     * `CartIndexComponent`
     * `CartIndex`
