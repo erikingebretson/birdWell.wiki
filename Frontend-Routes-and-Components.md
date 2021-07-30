@@ -3,7 +3,7 @@
 * `/`
     * `HomepageContainer`
     * `Homepage`
-        * `TopNavigation` - links to `ShowShow`, ``
+        * `TopNavigation` - links to `/shoes`, `/cart`, `/account`
         * `HomepageHero`
         * `CollectionsCarousel`   
 * `/account`
