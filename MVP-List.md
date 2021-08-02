@@ -6,8 +6,6 @@ The app clone will feature a homepage, product list page and product detail page
 1. Hosting on Heroku
 2. User Auth / Login
     * User can create acount and log in
-    * DB Setup
-        * Seeded with product details and review instances 
     * time estimate: 1 day | 8/3 completion
 3. AWS
     * Amazon AWS S3 image hosting
