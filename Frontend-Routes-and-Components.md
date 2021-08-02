@@ -8,9 +8,10 @@
         * `CollectionsCarousel`   
 * `/account`
     * `AccountShowContainer`
-    * `UserForm`
+        * `Account`
+    * `AccountForms`
         * `LoginForm`
-        * `CreateAccountForm`
+        * `SignUpForm`
 * `/cart`
     * `CartIndexContainer`
     * `CartIndex`
