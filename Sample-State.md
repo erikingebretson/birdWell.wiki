@@ -28,7 +28,7 @@
                  cart_id: [1],
                  review_id: []
                  }
-               }
+               },
         reviews: {
                  id: 1,
                  title: "So comfy!",
