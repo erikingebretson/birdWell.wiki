@@ -8,14 +8,14 @@
                   password_digest: ex1234,
                   session_token: ex5678,
                   cart_id: 1,
-                  review_id: [],
+                  review: [],
                 }
                },
         carts: {
              1: {
                   id: 1,
-                  user_id: 1,
-                  product_id: [1,2,3,3],
+                  user: 1,
+                  product: [1,2,3,3],
                 }
                },
         products: {
