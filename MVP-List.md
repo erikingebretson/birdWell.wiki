@@ -12,7 +12,7 @@ The app clone will feature a homepage, product list page and product detail page
     * time estimate: 1 days | 8/4 completion
 4. Product List and Detail pages
     * Product List Page
-        * seed db with products - 4 mens / 4 womens
+        * seed db with products
         * PLP grid including image thumbnail colorway carousel 
     * Product Detail Page
         * Includes product name, colorway thumbnails, sizes, review average score,
